@@ -1,0 +1,8 @@
+{
+  "name": "Copy of QuickFinance",
+  "description": "Intelligent financial workflow parser that converts natural language financial data into structured JSON and visualizations.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
